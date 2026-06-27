@@ -19,6 +19,7 @@ Threat modeling is valuable in interviews because it shows structured reasoning 
 ## Quickstart
 
 ```bash
+python -m pip install -e .
 python -m unittest discover -s tests
 python -m threat_model_stride examples/architecture.json
 ```
