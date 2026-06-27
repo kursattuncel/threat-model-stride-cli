@@ -1,0 +1,18 @@
+{
+  "system": "Training Portal",
+  "components": ["browser", "api", "database"],
+  "data_flows": [
+    {
+      "source": "browser",
+      "destination": "api",
+      "data": "session token",
+      "trust_boundary": "internet to application"
+    },
+    {
+      "source": "api",
+      "destination": "database",
+      "data": "learner profile",
+      "trust_boundary": "application to data tier"
+    }
+  ]
+}
